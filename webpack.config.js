@@ -5,6 +5,7 @@ const path = require('path');
 
 
 module.exports = (env, arg) => ({
+  // entry: ['./src/app.js', './src/sass/base.scss'], // SCSS [Deprecated]
   entry: ['./src/app.js', './src/css/index.css'],
   output: {
     filename: "main.bundle.js",
@@ -33,6 +34,20 @@ module.exports = (env, arg) => ({
         name: '[path][name].[ext]',
       }
     },
+    // SCSS [Deprecated]
+    // {
+    //   test: /\.scss$/,
+    //   use: [
+    //     { loader: MiniCssExtractPlugin.loader },
+    //     { loader: "css-loader" },
+    //     {
+    //       loader: "sass-loader",
+    //       options: {
+    //         sourceMap: false
+    //       }
+    //     }],
+    //   exclude: /node_modules/,
+    // }, 
     {
       test: /\.css$/,
       use: ['style-loader', 'css-loader'],
