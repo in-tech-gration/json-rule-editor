@@ -1,0 +1,35 @@
+{
+	"name": "Employee-Salary",
+	"attributes": [
+		{
+			"name": "designation",
+			"type": "string"
+		},
+		{
+			"name": "experience",
+			"type": "number"
+		}
+	],
+	"decisions": [
+		{
+			"conditions": {
+				"all": [
+					{
+						"fact": "designation",
+						"operator": "equal",
+						"value": "manager"
+					},
+					{
+						"fact": "experience",
+						"operator": "greaterThan",
+						"value": 5
+					}
+				]
+			},
+			"event": {
+				"type": "$5000",
+				"params": {}
+			}
+		}
+	]
+}
