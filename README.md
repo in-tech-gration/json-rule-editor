@@ -1,4 +1,4 @@
-## json-rule-editor
+## json-rule-editor x (v2)
 
 ### Getting Started
 
